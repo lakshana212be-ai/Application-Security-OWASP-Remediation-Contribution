@@ -1,0 +1,9 @@
+{
+  "name":"secure-review",
+  "version":"1.0.0",
+  "private":true,
+  "type":"module",
+  "scripts":{"start":"node local-server.js","test":"node --test"},
+  "engines":{"node":">=22"},
+  "description":"Defensive AppSec evidence and remediation dashboard"
+}

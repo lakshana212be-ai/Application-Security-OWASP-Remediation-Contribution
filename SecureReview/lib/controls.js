@@ -1,0 +1,10 @@
+export const controls = Object.freeze([
+  {id:'headers', title:'Security headers', area:'Configuration', priority:'High', detail:'Confirm restrictive CSP, framing protection, and MIME sniffing protection.', recommendation:'Apply a restrictive CSP and appropriate security response headers.'},
+  {id:'validation', title:'Input validation', area:'Injection prevention', priority:'High', detail:'Confirm request fields, types, limits and unknown properties are checked.', recommendation:'Validate inputs on the server with an explicit allowlist.'},
+  {id:'access', title:'Access control', area:'Authorization', priority:'High', detail:'Confirm restricted operations require server-side authorization.', recommendation:'Deny access by default and check authorization at the operation boundary.'},
+  {id:'secrets', title:'Secret management', area:'Cryptography', priority:'High', detail:'Confirm credentials are kept outside source code and client bundles.', recommendation:'Store secrets in deployment environment variables and rotate exposed credentials.'},
+  {id:'errors', title:'Safe error responses', area:'Exception handling', priority:'Medium', detail:'Confirm internal errors and stack traces are not returned to clients.', recommendation:'Return generic public errors and use restricted internal logs.'},
+  {id:'dependencies', title:'Dependency review', area:'Supply chain', priority:'Medium', detail:'Confirm dependencies are reviewed, pinned where appropriate and maintained.', recommendation:'Review dependency changes and run security checks in CI.'},
+  {id:'logging', title:'Security logging', area:'Monitoring', priority:'Medium', detail:'Confirm security-relevant events are recorded without confidential inputs.', recommendation:'Use structured, privacy-aware logs and define alerting responsibilities.'},
+  {id:'transport', title:'Secure transport', area:'Cryptography', priority:'High', detail:'Confirm production requests use HTTPS and sensitive data is protected.', recommendation:'Enforce HTTPS and verify transport settings in the deployment.'}
+]);

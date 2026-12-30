@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SecureReview | AppSec workspace</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body>
+<header><div class="brand"><span class="mark" aria-hidden="true">S</span><div>SecureReview<small>Application security workspace</small></div></div><button id="export" class="secondary" disabled>Export report</button></header>
+<main>
+<section class="hero"><div><div class="eyebrow">APPSEC HARDENING</div><h1>Build security into every release.</h1><p>Review controls, record evidence, and prioritize remediation for a repository you are authorized to assess.</p></div><div class="score"><span>Evidence coverage</span><strong id="percent">—</strong><progress id="bar" max="100" value="0" aria-label="Evidence coverage"></progress><small>Self-reported, not a vulnerability scan</small></div></section>
+<section class="stats" aria-label="Assessment overview"><article><span>Verified</span><strong id="verified">0</strong></article><article><span>Needs remediation</span><strong id="gaps">0</strong></article><article><span>Pending review</span><strong id="pending">0</strong></article></section>
+<section class="panel"><div class="sectionhead"><div><h2>Control checklist</h2><p>Check evidence before marking a control verified.</p></div><label class="project">Repository name<input id="project" maxlength="80" placeholder="e.g. my-app" value="SecureReview demo"></label></div>
+<div id="controls" class="controls" aria-live="polite"><p>Loading security controls…</p></div>
+<div class="actions"><button id="review" disabled>Calculate assessment</button><button id="reset" class="secondary" disabled>Reset review</button><p id="message" role="status"></p></div></section>
+<section class="panel"><h2>Remediation queue</h2><p>Controls marked as gaps will appear here after calculation.</p><div id="queue"><p class="empty">No assessment calculated yet.</p></div></section>
+<footer>Educational AppSec review • No remote targets, secrets or scan data are collected.</footer>
+</main></body></html>

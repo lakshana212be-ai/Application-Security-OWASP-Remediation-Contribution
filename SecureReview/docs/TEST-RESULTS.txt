@@ -1,0 +1,31 @@
+
+> secure-review@1.0.0 test
+> node --test
+
+✔ all pending gives zero verified coverage (2.188425ms)
+✔ all verified requires evidence and gives full coverage (0.374913ms)
+✔ mixed review counts gaps correctly (1.198476ms)
+✔ verified without evidence rejected (0.558973ms)
+✔ reject duplicate control (0.239944ms)
+✔ reject missing control (0.351113ms)
+✔ reject unknown status (0.136791ms)
+✔ reject unexpected field (0.141929ms)
+✔ reject invalid project (0.6104ms)
+✔ reject oversized notes (1.232892ms)
+✔ reject null and array (0.185874ms)
+✔ GET returns catalog and no-store (0.524603ms)
+✔ POST returns result (0.398317ms)
+✔ unsupported method is rejected (0.095531ms)
+✔ wrong media type rejected (0.097814ms)
+✔ malformed JSON rejected (0.145595ms)
+✔ oversized body rejected (0.176109ms)
+✔ invalid parsed request rejected (0.083593ms)
+✔ unexpected serialization failure does not expose stack (0.221927ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 337.753546
